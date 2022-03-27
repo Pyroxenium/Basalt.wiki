@@ -1,1 +1,1 @@
-OwO
+Hi i am Noryie, a hobby programmer
