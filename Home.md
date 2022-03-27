@@ -8,7 +8,7 @@ After that, you just have to put this on top of your program:
 
 now you are able to access everything from NyoUI.lua.
 
-#Object Documentation
+# Object Documentation
 
 * Screens
 * Frames
