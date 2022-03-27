@@ -10,8 +10,8 @@ now you are able to access everything from NyoUI.lua.
 
 # Object Documentation
 
-* Screens
-* Frames
+* [Screens](https://github.com/NoryiE/NyoUI/wiki/Frames-(and-Screens))
+* [Frames](https://github.com/NoryiE/NyoUI/wiki/Frames-(and-Screens))
 * Button
 * Label
 * Dropdown
