@@ -9,7 +9,9 @@ local firstScreen = screen.new("myFirstScreen")
 ````
 **args:** string identifaction id. if you create 2 frames with the same id, the second one will return nil<br>
 **returns:** a new frame object
-# frame:addFrame
+
+For what do i need screens? First, its your entry point for everything you want to create, second if you need multiple 'sub'-windows you create multiple screens
+# addFrame
 The same as screen, but it will have a parent frame
 ````lua
 frame:addFrame("myFirstFrame")
@@ -21,7 +23,7 @@ Example:
 local aScreen = screen.new("myFirstScreen")
 local aFrame = aScreen:addFrame("myFirstFrame")
 ````
-# frame:setTitle
+# setTitle
 Changes the title from a frame or screen
 ````lua
 frame:setTitle("My first Frame!")
@@ -40,7 +42,7 @@ local aScreen = screen.new("myFirstScreen")
 local aFrame = aScreen:addFrame("myFirstFrame"):setTitle("My first Frame!")
 ````
 
-# frame:setTitleAlign
+# setTitleAlign
 Sets the title alignment
 ````lua
 local aScreen = screen.new("myFirstScreen"):setTitle("My first Frame!"):setTitleAlign("right")
@@ -50,7 +52,7 @@ local aScreen = screen.new("myFirstScreen"):setTitle("My first Frame!"):setTitle
 
 
 
-# frame:setPosition
+# setPosition
 Changes the position relative to its parent frame
 ````lua
 local aScreen = screen.new("myFirstScreen"):setPosition(2,3)
@@ -60,7 +62,7 @@ local aScreen = screen.new("myFirstScreen"):setPosition(2,3)
 
 
 
-# frame:setBackground
+# setBackground
 Changes the background color from the frame
 ````lua
 local aScreen = screen.new("myFirstScreen"):setBackground(colors.lightGray)
@@ -68,7 +70,7 @@ local aScreen = screen.new("myFirstScreen"):setBackground(colors.lightGray)
 **args:** int color<br>
 **returns:** the frame object
 
-# frame:setForeground
+# setForeground
 Changes the text color from the frame
 ````lua
 local aScreen = screen.new("myFirstScreen"):setForeground(colors.black)
@@ -76,7 +78,7 @@ local aScreen = screen.new("myFirstScreen"):setForeground(colors.black)
 **args:** int color<br>
 **returns:** the frame object
 
-# frame:setSize
+# setSize
 Changes the frame size
 ````lua
 local aScreen = screen.new("myFirstScreen"):setSize(15,5)
@@ -84,7 +86,7 @@ local aScreen = screen.new("myFirstScreen"):setSize(15,5)
 **args:** int width, int length<br>
 **returns:** the frame object
 
-# frame:showBar
+# showBar
 shows/hides the bar on top where you will see the title if its active
 ````lua
 local aScreen = screen.new("myFirstScreen"):showBar()
@@ -92,7 +94,7 @@ local aScreen = screen.new("myFirstScreen"):showBar()
 **args:** bool isVisible (no args = true)<br>
 **returns:** the frame object<br>
 
-# frame:isModifierActive
+# isModifierActive
 returns true if user is currently holding a key
 ````lua
 local aScreen = screen.new("myFirstScreen"):isModifierActive("shift")
@@ -112,15 +114,15 @@ else
 end)
 ````
 
-# frame:show
+# show
 shows the frame on the screen
 ````lua
 local aScreen = screen.new("myFirstScreen"):show()
 ````
 **args:** -
 **returns:** the frame object
-# frame:hide
 
+# hide
 hides the frame
 ````lua
 local aScreen = screen.new("myFirstScreen"):hide()
@@ -135,7 +137,7 @@ aScreen:addButton("myFirstButton"):setText("Exit"):onClick(function()
 end)
 ````
 
-# frame:remove
+# remove
 removes the frame and its children objects completly
 ````lua
 local aScreen = screen.new("myFirstScreen"):remove()
@@ -143,7 +145,7 @@ local aScreen = screen.new("myFirstScreen"):remove()
 **args:** -<br>
 **returns:** -<br>
 
-# frame:getObject 
+# getObject 
 returns a created object (arg = id)
 ````lua
 local aScreen = screen.new("myFirstScreen")
@@ -153,7 +155,7 @@ local aButton = aScreen:getObject("myFirstButton")
 **args:** the id of the created object (has to be a child from the frame<br>
 **returns:** object or nil
 
-# frame:removeObject 
+# removeObject 
 removes the object with the id
 ````lua
 local aScreen = screen.new("myFirstScreen")
@@ -163,7 +165,7 @@ aScreen:removeObject("myFirstButton")
 **args:** the id of the created object (has to be a child from the frame<br>
 **returns:** object or nil
 
-# frame:setFocusedElement 
+# setFocusedElement 
 changes the currently focused element
 ````lua
 local aScreen = screen.new("myFirstScreen")
@@ -172,7 +174,7 @@ aScreen:setFocusedElement(aButton)
 ````
 **args:** the object you want to set as focus, has to be a children
 **returns:** the frame object
-# frame:removeFocusedElement 
+# removeFocusedElement 
 removes the focus of the currently focused element
 ````lua
 local aScreen = screen.new("myFirstScreen")
@@ -181,7 +183,8 @@ aScreen:removeFocusedElement(aButton)
 ````
 **args:** the object you want to set as focus, has to be a children
 **returns:** the frame object
-# frame:getFocusedElement
+
+# getFocusedElement
 gets the currently focused element
 ````lua
 local aScreen = screen.new("myFirstScreen")
@@ -191,7 +194,7 @@ local focusedObject = aScreen:getFocusedElement()
 **args:** -<br>
 **returns:** object<br>
 
-# frame:setMoveable(bool) 
+# setMoveable(bool) 
 sets if the frame should be moveable or not (to move the frame you need to drag it on the top bar)
 
 ````lua
@@ -199,15 +202,3 @@ local aScreen = screen.new("myFirstScreen"):setMoveable(true)
 ````
 **args:** bool<br>
 **returns:** object<br>
-# frame:addObject
-    WIP
-# frame:drawObject
-    WIP
-# frame:mouseEvent
-    WIP
-# frame:keyEvent
-    WIP
-# frame:getFocusEvent
-    WIP
-# frame:changeZIndexOfObj 
-    WIP
