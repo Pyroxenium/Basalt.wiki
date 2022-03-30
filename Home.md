@@ -10,7 +10,7 @@ now you are able to access everything from NyoUI.lua.
 
 # Objects
 
-* [Screens](https://github.com/NoryiE/NyoUI/wiki/Frames-(and-Screens))
+* Object
 * [Frames](https://github.com/NoryiE/NyoUI/wiki/Frames-(and-Screens))
 * Button
 * Label
