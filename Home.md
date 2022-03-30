@@ -11,7 +11,7 @@ now you are able to access everything from NyoUI.lua.
 # Objects
 
 * Object
-* [Frames](https://github.com/NoryiE/NyoUI/wiki/Frames-(and-Screens))
+* [Frame](https://github.com/NoryiE/NyoUI/wiki/Frames-(and-Screens))
 * Button
 * Label
 * Dropdown
