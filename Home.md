@@ -25,6 +25,7 @@ now you are able to access everything from NyoUI.lua.
 Here is a premade installer you can add into your script if you want:
 
 This is a visual version, it asks the user if he wants to install NyoUI.lua (if not found)
+![](https://imgur.com/a/FOT9bUs)
 ````lua
 --NyoUI configurated installer
 local filePath = "NyoUI.lua" --here you can change the file path default: NyoUI.lua
