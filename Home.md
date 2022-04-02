@@ -8,7 +8,7 @@ After that, you just have to put this on top of your program:
 
 now you are able to access everything from NyoUI.lua.
 
-# Objects
+# Objectlist
 
 * Object
 * [Frame](https://github.com/NoryiE/NyoUI/wiki/Frames-(and-Screens))
