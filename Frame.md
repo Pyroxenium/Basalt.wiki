@@ -1,6 +1,7 @@
 Here are all possible functions you can use with frames:
 
-<img src="https://i.imgur.com/aikc0K1.png" alt="frame1" style="height:150px;"/>  
+<a href="https://i.imgur.com/aikc0K1.png"><img src="https://i.imgur.com/aikc0K1.png" height="500" /></a>
+
 # CreateFrame
 this function creates a new frame
 ````lua
