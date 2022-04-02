@@ -24,6 +24,7 @@ now you are able to access everything from NyoUI.lua.
 * [Program](https://github.com/NoryiE/NyoUI/wiki/Program) -- more special thing, with that you are able to execute programs (shell is also a program so yea you can execute a shell)
 * [Animation](https://github.com/NoryiE/NyoUI/wiki/Animation) -- with animations you are able to create cute !simple! animations
 * [Timer](https://github.com/NoryiE/NyoUI/wiki/Timer) -- with timers you are able to create function which gets called every x amount of seconds
+* [Slider](https://github.com/NoryiE/NyoUI/wiki/Slider) -- WIP
 
 # Useful Pages
 
