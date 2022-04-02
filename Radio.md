@@ -2,7 +2,7 @@ Radios are objects, where the user can choose between different items.<br>
 Here is a example of how to create a standard radio:
 
 ````lua
-local mainFrame = CreateFrame("myFirstFrame"):show()
+local mainFrame = NyoUI.createFrame("myFirstFrame"):show()
 local aRadio = mainFrame:addRadio("myFirstRadio"):show()
 ````
 
@@ -40,7 +40,7 @@ aRadio:removeItem(2)
 ## setSymbol
 changes the selected symbol
 ````lua
-local mainFrame = CreateFrame("myFirstFrame"):show()
+local mainFrame = NyoUI.createFrame("myFirstFrame"):show()
 local aInput = mainFrame:addInput("myFirstInput"):setInputType("password"):show()
 ````
 **args:** char<br>
