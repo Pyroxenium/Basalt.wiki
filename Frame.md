@@ -1,6 +1,6 @@
 Here are all possible functions you can use with frames:
 
-![](https://i.imgur.com/aikc0K1.png)
+<img src="https://i.imgur.com/aikc0K1.png" alt="frame1" style="width:150px;"/>
 # CreateFrame
 this function creates a new frame
 ````lua
