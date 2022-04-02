@@ -67,6 +67,7 @@ if not(fs.exists(filePath))then
             end
             if(p3==h/2+2)and(p2<=w/2+7)and(p2>=w/2+5)then
                 _installerWindow.setVisible(false)
+                return
             end
         end
     end
