@@ -66,7 +66,7 @@ create a fully sized frame with a list, where it logs all your debug messages
 ````lua
 NyoUI.debug("Hi i am cute")
 ````
-**args:** ... (multiple args are possible, like print does<br>
+**args:** ... (multiple args are possible, like print does)<br>
 **returns:**-<br>
 
 # Tipps
