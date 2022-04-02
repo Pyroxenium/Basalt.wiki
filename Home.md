@@ -10,7 +10,7 @@ now you are able to access everything from NyoUI.lua.
 
 # Objectlist
 
-* [NyoUI](https://github.com/NoryiE/NyoUI/wiki/NyoUI) -- the beginning part
+* [NyoUI](https://github.com/NoryiE/NyoUI/wiki/NyoUI) -- The Manager
 * [Object](https://github.com/NoryiE/NyoUI/wiki/Object) -- the base class for everything
 * [Frame](https://github.com/NoryiE/NyoUI/wiki/Frame) -- Frames are the objects where everything gets drawn on, titanium would call them container
 * [Button](https://github.com/NoryiE/NyoUI/wiki/Button) -- for some clicki clicki
