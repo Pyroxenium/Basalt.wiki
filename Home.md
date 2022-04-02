@@ -10,7 +10,7 @@ now you are able to access everything from NyoUI.lua.
 
 # Objectlist
 
-* [Object](https://github.com/NoryiE/NyoUI/wiki/Object) -- - the base class for everything
+* [Object](https://github.com/NoryiE/NyoUI/wiki/Object) -- the base class for everything
 * [Frame](https://github.com/NoryiE/NyoUI/wiki/Frame) -- Frames are the objects where everything gets drawn on
 * [Button](https://github.com/NoryiE/NyoUI/wiki/Button) -- for some clicki clicki
 * [Label](https://github.com/NoryiE/NyoUI/wiki/Label) -- you also need text to your clickis
