@@ -1,4 +1,4 @@
-Buttons are a objects, which execute function by clicking on them
+Buttons are objects, which execute function by clicking on them
 
 Here is a example of how to create a standard button:
 
