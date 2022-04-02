@@ -20,7 +20,7 @@ now you are able to access everything from NyoUI.lua.
 * Radio
 * Textfield
 * Scrollbar
-* programWindow
+* Program
 
 # Installer
 Here is a premade installer you can add into your script if you want:
