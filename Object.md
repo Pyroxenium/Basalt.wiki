@@ -21,7 +21,7 @@ button:show()
 **args:** -<br>
 **returns:** the object<br>
 
-# setPosition
+## setPosition
 Changes the position relative to its parent frame
 ````lua
 local mainFrame = NyoUI.createFrame("myFirstFrame"):setPosition(2,3)
