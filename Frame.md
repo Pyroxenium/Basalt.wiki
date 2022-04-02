@@ -137,7 +137,7 @@ local focusedObject = mainFrame:getFocusedElement()
 **args:** -<br>
 **returns:** object<br>
 
-# setMoveable(bool) 
+# setMoveable
 sets if the frame should be moveable or not (to move the frame you need to drag it on the top bar)
 
 ````lua
