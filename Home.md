@@ -21,6 +21,7 @@ now you are able to access everything from NyoUI.lua.
 * Textfield
 * Scrollbar
 * Program
+* Animation
 
 # Installer
 Here is a premade installer you can add into your script if you want:
