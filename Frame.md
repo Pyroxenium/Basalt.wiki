@@ -1,5 +1,5 @@
 Here are all possible functions you can use with frames:
-
+https://i.imgur.com/aikc0K1.png
 # CreateFrame
 this function creates a new frame
 ````lua
