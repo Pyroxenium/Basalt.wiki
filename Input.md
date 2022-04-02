@@ -1,4 +1,4 @@
-Inputs are a objects, where the user can make inputs 
+Inputs are objects, where the user can write something and you can read the value
 Here is a example of how to create a standard input:
 
 ````lua
