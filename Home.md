@@ -6,7 +6,7 @@ After that, you just have to put this on top of your program:
 
 `local basalt = dofile("basalt.lua")`
 
-now you are able to access everything from NyoUI.lua.
+now you are able to access everything from the Basalt Framework:
 
 # Objectlist
 
