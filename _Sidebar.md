@@ -1,8 +1,10 @@
 ## Wiki Navigation
 
 <details><summary>Home</summary>
-<a href="https://github.com/NoryiE/Basalt/wiki">How To</a><br>
-<a href="https://github.com/NoryiE/Basalt/wiki">Installer</a><br>
+<ol>
+<li><a href="https://github.com/NoryiE/Basalt/wiki">How To</a></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki">Installer</a><br></li>
+</ol>
 </details>
 <details><summary>Objects</summary>
 
