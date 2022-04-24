@@ -1,8 +1,8 @@
-## Basalt Information
+## Wiki Navigation
 
 <details><summary>Home</summary>
-[How To](https://github.com/NoryiE/Basalt/wiki)<br>
-[Installer](https://github.com/NoryiE/Basalt/wiki)<br>
+<a href="https://github.com/NoryiE/Basalt/wiki">How To</a><br>
+<a href="https://github.com/NoryiE/Basalt/wiki">Installer</a><br>
 </details>
 <details><summary>Objects</summary>
 
