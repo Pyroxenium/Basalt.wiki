@@ -8,23 +8,22 @@
 </details>
 <details><summary>Objects</summary>
 <ul>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Object</a></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Frame</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Button</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Label</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Input</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Checkbox</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">List</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Dropdown</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Radio</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Menubar</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Slider</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Scrollbar</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Textfield</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Program</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Timer</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Animation</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Button</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Object">Object</a></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Frame">Frame</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Button">Button</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Label">Label</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Input">Input</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Checkbox">Checkbox</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/List">List</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Dropdown">Dropdown</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Radio">Radio</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Menubar">Menubar</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Slider">Slider</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Scrollbar">Scrollbar</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Textfield">Textfield</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Program">Program</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Timer">Timer</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Animation">Animation</a><br></li>
 </ul>
 </details>
 </details>
