@@ -24,7 +24,7 @@
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Program">Program</a><br></li>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Timer">Timer</a><br></li>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Animation">Animation</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki/Animation">Thread</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Thread">Thread</a><br></li>
 </ul>
 </details>
 </details>
