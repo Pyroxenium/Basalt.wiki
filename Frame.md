@@ -1,8 +1,6 @@
-Here are all possible functions you can use with frames:
-
-# WIP
-
 <a href="https://i.imgur.com/aikc0K1.png"><img src="https://i.imgur.com/aikc0K1.png" height="500" /></a>
+
+Here are all possible functions you can use with frames:
 
 # basalt.createFrame
 this function creates a new frame
