@@ -3,7 +3,7 @@
 <details open><summary>Home</summary>
 <ul>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/How-To">How To</a></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki">Installer</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/installer">Installer</a><br></li>
 </ul>
 </details>
 <details open><summary>Objects</summary>
