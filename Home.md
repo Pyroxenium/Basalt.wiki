@@ -1,6 +1,6 @@
 ### Welcome to basalt's wiki page!<br>
 
-![Preview](https://media0.giphy.com/media/fvmNPshXKeU7FFA9iA/giphy.gif?cid=790b76115d3c97c3ddc680feb4842da2393d9be640599d2c&rid=giphy.gif&ct=g)
+![Preview](https://media0.giphy.com/media/fvmNPshXKeU7FFA9iA/giphy.gif)
 
 Here you can find all informations about how to use basalt and all the possible things you can do by using this framework. Basalt wants to be a use for visually displaying input options to users.
 
