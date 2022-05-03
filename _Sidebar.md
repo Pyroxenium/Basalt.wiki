@@ -35,4 +35,5 @@
 <details><summary>Advanced</summary>
 </details>
 
-<a href="https://github.com/NoryiE/Basalt/wiki/Tipps">Tipps</a><br>
+<ul>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Tipps">Tipps</a><br></li>
