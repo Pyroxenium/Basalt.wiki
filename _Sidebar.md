@@ -1,12 +1,12 @@
 ## Wiki Navigation
 
-<details><summary>Home</summary>
+<details open><summary>Home</summary>
 <ul>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/How-To">How To</a></li>
 <li><a href="https://github.com/NoryiE/Basalt/wiki">Installer</a><br></li>
 </ul>
 </details>
-<details><summary>Objects</summary>
+<details open><summary>Objects</summary>
 <ul>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Object">Object</a></li>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Basalt">Basalt</a></li>
@@ -29,7 +29,7 @@
 </ul>
 </details>
 
-<details><summary>Tipps</summary>
+<details open><summary>Tipps</summary>
 <ul>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Executing-own-logic">Executing own logic</a><br></li>
 </ul>
