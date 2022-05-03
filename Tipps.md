@@ -1,6 +1,6 @@
 # Executing own logic handler
 
-You question yourself how you can execute your own system while basalt is also running? There are multiple ways of doing that:
+You question yourself how you can execute your own logic while basalt is also active? There are multiple ways of doing that:
 
 ## Number 1:
 Using parallel.waitForAll
