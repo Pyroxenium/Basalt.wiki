@@ -28,12 +28,6 @@
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Thread">Thread</a><br></li>
 </ul>
 </details>
-</details>
-<details><summary>Design & Animation</summary>
-
-</details>
-<details><summary>Advanced</summary>
-</details>
 
 <details><summary>Tipps</summary>
 <ul>
