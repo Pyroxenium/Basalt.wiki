@@ -35,5 +35,8 @@
 <details><summary>Advanced</summary>
 </details>
 
+<details><summary>Tipps</summary>
 <ul>
-<li><a href="https://github.com/NoryiE/Basalt/wiki/Tipps">Tipps</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Executing-own-logic">Executing own logic</a><br></li>
+</ul>
+</details>
