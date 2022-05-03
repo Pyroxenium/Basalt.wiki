@@ -9,6 +9,7 @@
 <details><summary>Objects</summary>
 <ul>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Object">Object</a></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Basalt">Basalt</a></li>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Frame">Frame</a><br></li>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Button">Button</a><br></li>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Label">Label</a><br></li>
