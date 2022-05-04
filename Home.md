@@ -11,4 +11,4 @@ On the right side of this page you can find a Wiki Navigation, where you can fin
 Obviously i've implemented some easter eggs, i call them "bugs" if you find one of these just create a new <a href="https://github.com/NoryiE/Basalt/issues">issue</a> or tell me in <a href="https://github.com/NoryiE/Basalt/discussions">discussions</a>.
 Also, if you have any questions you can use <a href="https://github.com/NoryiE/Basalt/discussions">discussions</a>.
 <br><br>
-The project is made for the actual computercraft version called CC:Tweaked - a very popular minecraft mod. If you are looking for information about CC:Tweaked check out this <a href="https://tweaked.cc/">page</a>.
+The project is made for the computercraft version called CC:Tweaked - a very popular minecraft mod. If you are looking for information about CC:Tweaked check out this <a href="https://tweaked.cc/">page</a>.
