@@ -28,6 +28,7 @@ end
 button:onClick(buttonClick)
 button:show()
 
+--Here you start the event listener.
 basalt.autoUpdate()
 ````
 You dont like the amount of lines you need for that? No problem, this does 1-1 the same thing as above:
