@@ -2,7 +2,7 @@ You want to know how to use basalt for your projects? Easy! Just use the followi
 
 `pastebin run ESs1mg7P`
 
-After you did this, edit your program and add the following line on top of your program:
+After this is done, edit your program and add the following line on top of your program:
 
 `local basalt = dofile("basalt.lua")`
 
