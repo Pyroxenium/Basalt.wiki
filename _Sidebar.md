@@ -32,6 +32,6 @@
 <details open><summary>Tipps</summary>
 <ul>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Executing-own-logic">Executing own logic</a><br></li>
-<li><a href="https://github.com/NoryiE/Basalt/wiki/Change-colors-on-buttons-while-user-is-holding-it">Changing Button colors</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Change-colors-on-buttons-while-user-is-holding-it">Changing button colors</a><br></li>
 </ul>
 </details>
