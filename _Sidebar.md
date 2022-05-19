@@ -23,6 +23,8 @@
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Scrollbar">Scrollbar</a><br></li>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Textfield">Textfield</a><br></li>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Program">Program</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Pane">Pane</a><br></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Image">Image</a><br></li>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Timer">Timer</a><br></li>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Animation">Animation</a><br></li>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Thread">Thread</a><br></li>
