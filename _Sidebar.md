@@ -2,7 +2,7 @@
 
 <details open><summary>Home</summary>
 <ul>
-<li><a href="https://github.com/NoryiE/Basalt/wiki/How-To">How To</a></li>
+<li><a href="https://github.com/NoryiE/Basalt/wiki/Getting-Started">Getting Started</a></li>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/installer">Installer</a><br></li>
 </ul>
 </details>
