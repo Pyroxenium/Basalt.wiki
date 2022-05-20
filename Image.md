@@ -19,7 +19,7 @@ local aButton = mainFrame:addImage("myFirstImage"):loadImage("randomImage.nfp")
 loads a blittle image into the memory.
 ````lua
 local mainFrame = basalt.createFrame("myFirstFrame"):show()
-local aButton = mainFrame:addImage("myFirstImage"):loadBlittleImage("blittleImage.")
+local aButton = mainFrame:addImage("myFirstImage"):loadBlittleImage("blittleImage.blt")
 ````
 **Arguments:** string path<br>
 **returns:** self<br>
