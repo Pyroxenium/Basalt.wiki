@@ -1,1 +1,1 @@
-Hi i am Noryie, a hobby programmer
+Thanks for checking out our wiki, join our discord for more help: discord.gg/yM7kndJdJJ
