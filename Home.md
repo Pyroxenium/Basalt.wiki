@@ -1,1 +1,1 @@
-# We have a new wiki [here](basalt.madefor.cc/)!
+# We have a new wiki [here](https://basalt.madefor.cc/)!
