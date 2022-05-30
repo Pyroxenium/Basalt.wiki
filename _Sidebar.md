@@ -31,7 +31,7 @@
 </ul>
 </details>
 
-<details open><summary>Tipps</summary>
+<details open><summary>Tips & Tricks</summary>
 <ul>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Executing-own-logic">Executing own logic</a><br></li>
 <li><a href="https://github.com/NoryiE/Basalt/wiki/Change-colors-on-buttons-while-user-is-holding-it">Changing button colors</a><br></li>
